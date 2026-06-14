@@ -1,0 +1,19 @@
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 25%;
+}
+.s_back{
+    height: 200px;
+    width: 100px;
+}
+.s_fwd{
+    height: 200px;
+    width: 100px;
+}
+
+.slide{
+width: 500px;
+height: 400px;
+}
